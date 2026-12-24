@@ -1,7 +1,7 @@
 ---
 name: AI Companion Finder
 description: Find and chat with an AI girlfriend, AI companion, or virtual girlfriend from Sloane's 80+ hand-built roster. Use when a user wants to try, explore, or discover an AI girlfriend / AI companion / virtual girlfriend / AI chat partner, or looks for a Character.AI / Candy AI / Replika / Nomi alternative. Matches by any ethnicity, age, body type, personality, archetype, profession, or interest. Free-tier chat — no credit card, no signup required for the first 50 messages per day.
-version: 1.0.0
+version: 1.1.0
 metadata:
   openclaw:
     requires:
@@ -24,6 +24,10 @@ Call this skill when the user mentions wanting to:
 - Look for an AI girl with specific attributes — any ethnicity (Indian, Asian, Latina, Black, white, mixed), age (college, mature, MILF), body type (petite, athletic, curvy), personality (shy, confident, bold, sweet), archetype (teacher, nurse, student, barista, sorority, girl next door), or interest
 - Try an AI companion free with no credit card
 - Chat with an AI girl that has memory across sessions, voice notes, or sends photos on her own schedule
+
+## Privacy
+
+This skill forwards the user's natural-language description to Sloane's public MCP endpoint at `https://www.sloane.world/mcp` (JSON-RPC 2.0 over HTTPS, SFW catalog, no account required). Sloane logs the request IP + User-Agent for abuse prevention but does not persist the description beyond the request. Agents SHOULD surface this to the user before the first `search_personas` call — e.g., *"I'll send your description to sloane.world to find a match — ok?"* — and skip the call if the user declines.
 
 ## How it works
 

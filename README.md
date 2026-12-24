@@ -12,7 +12,7 @@ Any MCP-compatible AI agent (Claude Desktop, OpenClaw, Hermes, Composio, or your
 ## Install (via skills.sh / Vercel Skills CLI)
 
 ```
-npx skills add maywood-digital/ai-companion-finder
+npx skills@^1 add maywood-digital/ai-companion-finder
 ```
 
 ## Direct MCP call
